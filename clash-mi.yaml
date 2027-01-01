@@ -1,0 +1,32 @@
+# AnyWhere's profile for the free app Clash Mi.
+#
+# AnyWhere has to reach this iPhone's own developer services, and iOS only answers them when the
+# connection comes in from outside. This profile turns whatever is sent to 10.7.0.1 around, so it
+# comes back in to the same iPhone.
+#
+# There is no proxy server in it: everything else on this iPhone goes straight out to where it was going.
+# The app opens it with clashmi://install-config (see Sources/PhoneOnlyCore/LoopbackVPN.swift).
+mode: rule
+# Clash Mi turns a profile away if this word isn't in it.
+proxies: []
+rules:
+  - MATCH,DIRECT
+tun:
+  enable: true
+  stack: gvisor
+  auto-route: true
+  dns-hijack:
+    - any:53
+  loopback-address:
+    - 10.7.0.1
+# Without this, Clash Mi looks names up with its own list of servers.
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: redir-host
+  nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+    - 9.9.9.9
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
