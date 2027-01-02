@@ -20,7 +20,7 @@ You need a Mac with Apple silicon (M1 or newer) and macOS 14 or newer, an iPhone
 
 ### 1. Change your iPhone's location from the Mac
 
-1. Download [AnyWhere-2.8.0.dmg](https://github.com/svaka2000/anywhere-app/releases/download/v2.8.0/AnyWhere-2.8.0.dmg), open it and drag **AnyWhere** onto **Applications**.
+1. Download [AnyWhere-2.8.1.dmg](https://github.com/svaka2000/anywhere-app/releases/download/v2.8.1/AnyWhere-2.8.1.dmg), open it and drag **AnyWhere** onto **Applications**.
 2. Open AnyWhere. macOS says it can't verify the app, because it isn't from the App Store. Open **System Settings ▸ Privacy & Security**, scroll down and click **Open Anyway**. You do this once.
 3. In the checklist, click **Install** next to the helper tool.
 4. Plug in the iPhone, unlock it and tap **Trust**.
@@ -48,7 +48,7 @@ Opening AnyWhere.ipa on the iPhone itself does nothing. iPhones only open apps s
 <details>
 <summary>Without signing in to AnyWhere, or from Windows and Linux</summary>
 
-1. Download [AnyWhere.ipa](https://github.com/svaka2000/anywhere-app/releases/download/v2.8.0/AnyWhere.ipa) on the computer.
+1. Download [AnyWhere.ipa](https://github.com/svaka2000/anywhere-app/releases/download/v2.8.1/AnyWhere.ipa) on the computer.
 2. Install the newest [iloader](https://iloader.app). On Windows, install iTunes too.
 3. Plug in the iPhone, sign in to iloader with your Apple ID, click your iPhone, then **Import IPA** and choose AnyWhere.ipa.
 4. On the iPhone, open **Settings ▸ General ▸ VPN & Device Management**, tap your Apple ID and tap **Trust**.
