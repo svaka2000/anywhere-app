@@ -107,3 +107,8 @@ Opening AnyWhere.ipa on the iPhone itself does nothing. iPhones only open apps s
 | The iPhone stays at the other place | Open AnyWhere and click **Stop**, or restart the iPhone. Restarting always brings the real location back. |
 | Anything else | Choose **Help ▸ Copy Diagnostics** and send it to us. Your iPhone's ID, your Apple ID and your user name are left out. |
 
+## Copies of AnyWhere
+
+Real downloads come only from this page and [getanywhereapp.com](https://getanywhereapp.com). Anywhere else, the file may have been changed, so don't install it. Seen a copy? Please tell us at getanywhereapp@gmail.com.
+
+© 2026–2027 the makers of AnyWhere, for the parts we made. You're welcome to download and use AnyWhere and to link here. Please don't re-upload it, sell it or put it out under another name. Parts made by others keep their own licenses.
